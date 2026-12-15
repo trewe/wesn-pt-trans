@@ -34,35 +34,35 @@ Translation progress:
  * wesnoth-tools                  —       13       0      97 ( 13%) -85
  * wesnoth-wof                    —       37       3     818 (  4%) -780
 
- » PT_BR                          —    17990     623   21392 ( 81%) -2818
+ » PT_BR                          —    20636      20   21392 ( 96%) -743
+ * wesnoth-wc                     —      515       0     515 (100%) -0
+ * wesnoth-utbs                   —     2020       0    2020 (100%) -0
+ * wesnoth-units                  —      832       0     832 (100%) -0
+ * wesnoth-tutorial               —      283       0     283 (100%) -0
+ * wesnoth-tsg                    —      630       0     630 (100%) -0
  * wesnoth-trow                   —     1011       0    1011 (100%) -0
+ * wesnoth-thot                   —      354       0     354 (100%) -0
+ * wesnoth-tb                     —      225       0     225 (100%) -0
+ * wesnoth-sotbe                  —      641       0     641 (100%) -0
  * wesnoth-sota                   —      645       0     645 (100%) -0
+ * wesnoth-sof                    —      667       0     667 (100%) -0
+ * wesnoth-nr                     —     1211       0    1211 (100%) -0
+ * wesnoth-multiplayer            —      330       0     330 (100%) -0
  * wesnoth-manual                 —      434       0     434 (100%) -0
  * wesnoth-low                    —      720       0     720 (100%) -0
+ * wesnoth-lib                    —     1574       0    1574 (100%) -0
+ * wesnoth-l                      —      435       0     435 (100%) -0
+ * wesnoth-httt                   —     1230       0    1230 (100%) -0
+ * wesnoth-editor                 —      119       0     119 (100%) -0
+ * wesnoth-dw                     —      465       0     465 (100%) -0
  * wesnoth-dm                     —      732       0     732 (100%) -0
+ * wesnoth-did                    —      957       0     957 (100%) -0
  * wesnoth-anl                    —      125       0     125 (100%) -0
- * wesnoth-tsg                    —      629       2     630 ( 99%) -0
- * wesnoth-thot                   —      353       2     354 ( 99%) -0
- * wesnoth-dw                     —      464       2     465 ( 99%) -0
- * wesnoth-tutorial               —      280       2     283 ( 98%) -3
- * wesnoth-sotbe                  —      637       3     641 ( 98%) -3
- * wesnoth-httt                   —     1223       8    1230 ( 98%) -0
- * wesnoth-sof                    —      659       8     667 ( 97%) -2
- * wesnoth-tb                     —      219       7     225 ( 94%) -0
- * wesnoth-utbs                   —     1923      28    2020 ( 93%) -71
- * wesnoth                        —     1376      38    1437 ( 93%) -25
- * wesnoth-help                   —      674      21     708 ( 92%) -15
- * wesnoth-did                    —      888      15     957 ( 91%) -56
- * wesnoth-manpages               —      307      14     335 ( 87%) -16
- * wesnoth-lib                    —     1422      70    1574 ( 85%) -84
- * wesnoth-editor                 —      108       6     119 ( 85%) -7
- * wesnoth-units                  —      748      44     832 ( 84%) -42
- * wesnoth-wc                     —      458      21     515 ( 84%) -38
- * wesnoth-multiplayer            —      289       9     330 ( 84%) -34
- * wesnoth-l                      —      394      28     435 ( 84%) -15
- * wesnoth-nr                     —     1071     131    1211 ( 77%) -11
- * wesnoth-tools                  —        8       0      98 (  8%) -91
- * wesnoth-wof                    —       31       0     818 (  3%) -788
- * wesnoth-ei                     —      162     164    1841 (  0%) -1517
+ * wesnoth                        —     1437       0    1437 (100%) -0
+ * wesnoth-ei                     —     1837       0    1841 ( 99%) -5
+ * wesnoth-tools                  —       97       0      98 ( 98%) -2
+ * wesnoth-manpages               —      333       2     335 ( 98%) -2
+ * wesnoth-help                   —      677      18     708 ( 93%) -15
+ * wesnoth-wof                    —      100       0     818 ( 12%) -719
 
  © wesn-pt-trans
